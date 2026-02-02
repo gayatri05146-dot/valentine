@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine Alert 💘</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff5f9e, #ffc3d9);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding-top: 60px;
+      color: #333;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      width: 320px;
+      margin: auto;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    button {
+      margin: 10px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background-color: #ff2f7a;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e6005c;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card" id="card">
+    <h2>🚨 Valentine’s Emergency 🚨</h2>
+    <p>You have been selected for a very important role.</p>
+    <p><strong>Question:</strong></p>
+    <p>Will you be MY Valentine? 😌💖</p>
+
+    <button onclick="yes()">YES BABY 😍</button>
+    <button onclick="wrong()">NO 😐</button>
+  </div>
+
+  <script>
+    function wrong() {
+      alert("WRONG ANSWER ❌😤 Try again.");
+    }
+
+    function yes() {
+      document.getElementById("card").innerHTML = `
+        <h2>🎉 CORRECT 🎉</h2>
+        <p>You chose wisely 😏</p>
+        <p>Congratulations!</p>
+        <p>You are officially:</p>
+        <p><strong>My Valentine 💘</strong></p>
+        <p>Prize includes:</p>
+        <p>💋 kisses<br>🤗 cuddles<br>🔥 spicy moments<br>👶 childish love forever</p>
+        <p>Happy Valentine’s Day, baby ❤️</p>
+      `;
+    }
+  </script>
+</body>
+</html>
